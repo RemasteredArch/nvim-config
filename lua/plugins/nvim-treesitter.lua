@@ -55,6 +55,11 @@ function M.with_ensure_installed(list)
             --
             -- See the relevant comment in `/lua/config/filetype.lua` for more details.
             vim.treesitter.language.register("caddy", "caddyfile")
+
+            -- Use the scheme Tree-sitter parser for Racket files, because the Racket parser seems
+            -- to pair parentheses incorrectly, which is kind of important for the parentheses
+            -- language. Not really sure how they managed it.
+            vim.treesitter.language.register("scheme", "racket")
         end
     }
 end
