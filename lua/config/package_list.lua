@@ -177,9 +177,6 @@ list.lazy = {
         end
     },
 
-    -- Searching.
-    require("plugins.nvim-rip-substitute"),
-
     -- UI.
     { "stevearc/dressing.nvim" },
     require("plugins.telescope"),

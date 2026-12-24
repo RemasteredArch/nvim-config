@@ -386,20 +386,6 @@ function module.cpp()
     })
 end
 
---- @return LazyKeysSpec[]
-function module.nvim_rip_substitute()
-    return {
-        {
-            "<leader>rs",
-            function()
-                require("rip-substitute").sub()
-            end,
-            mode = { "n", "x" },
-            desc = " substitute with ripgrep"
-        }
-    }
-end
-
 --- Keybindings for [sqls](https://github.com/sqls-server/sqls), a SQL language server.
 ---
 --- Depends on [sqls.nvim](https://github.com/nanotee/sqls.nvim/).
