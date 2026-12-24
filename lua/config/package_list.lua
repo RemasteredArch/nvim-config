@@ -169,14 +169,6 @@ list.lazy = {
     -- Code screenshots
     require("plugins.silicon"),
 
-    {
-        "ziontee113/icon-picker.nvim",
-        lazy = true,
-        config = function()
-            require("icon-picker").setup({ disable_legacy_commands = true })
-        end
-    },
-
     -- UI.
     { "stevearc/dressing.nvim" },
     require("plugins.telescope"),
