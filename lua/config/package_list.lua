@@ -77,7 +77,6 @@ local list = {
         "scheme",
         "sql",
         "ssh_config",
-        "tmux",
         "toml",
         "typescript",
         "typst",
