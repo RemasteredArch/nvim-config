@@ -149,6 +149,7 @@ list.lazy = {
     -- Color scheme.
     {
         "catppuccin/nvim",
+        commit = "5b5e3aef9ad7af84f463d17b5479f06b87d5c429",
         name = "catppuccin",
         opts = {
             integrations = {
