@@ -61,9 +61,6 @@ or [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim/) for a build-you
     on [`openjdk-21-jdk`](https://packages.ubuntu.com/noble/openjdk-21-jdk) from the Ubuntu 24.04 repositories
   - This project is not tested on Windows,
     but [Eclipse Temurin](https://adoptium.net/) is my go-to OpenJDK distribution on Windows
-- [Go](https://go.dev/) toolchain
-  - [sqls](https://github.com/sqls-server/sqls)
-    currently [needs Go >= 1.21](https://github.com/sqls-server/sqls/blob/efe7f66d16e9479e242d3876c2a4a878ee190568/go.mod#L3)
 - Python 3, including virtual environments
   - Not sure what minor version exactly,
     but what the Ubuntu 24.04 packages `python3` and `python3-venv` provide something new enough.

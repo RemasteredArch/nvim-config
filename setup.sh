@@ -165,7 +165,6 @@ EOF
             curl
             g++
             git
-            golang
             gzip
             ninja-build
             openjdk-21-jdk

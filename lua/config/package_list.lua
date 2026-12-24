@@ -92,9 +92,6 @@ local list = {
             yaml = {
                 "actionlint" -- GitHub Actions workflow files
             },
-            sql = {
-                "sqruff"
-            },
             dockerfile = {
                 "hadolint"
             }
@@ -102,7 +99,6 @@ local list = {
         formatter = {
             markdown = { "mdformat" },
             yaml = { "yamlfmt" },
-            sql = { "sqruff" },
             bash = { "shfmt" },
             sh = { "shfmt" },
             python = { "ruff" }
@@ -125,7 +121,6 @@ local list = {
             "neocmake",                             -- CMake build scripts.
             nix.has_nix() and "nil_ls" or nil,      -- Nix.
             -- "rust_analyzer", -- Install with `rustup compent add rust-analyzer` instead.
-            "sqls",                                 -- SQL.
             "taplo",                                -- TOML.
             "tinymist",                             -- Typst.
             "ty",                                   -- Python.
@@ -227,10 +222,6 @@ list.lazy = {
     require("plugins.lazydev"),
     require("plugins.markdown_preview"),
     require("plugins.typst_preview"),
-    {
-        "nanotee/sqls.nvim",
-        ft = { "sql" }
-    },
 
     -- Write files with superuser permissions.
     { "lambdalisue/vim-suda" }

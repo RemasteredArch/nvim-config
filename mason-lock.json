@@ -23,8 +23,6 @@
   "ruff": "0.17.8",
   "shellcheck": "v0.11.0",
   "shfmt": "v3.15.0",
-  "sqls": "v0.2.48",
-  "sqruff": "v0.45.0",
   "taplo": "0.10.0",
   "tinymist": "v0.14.6",
   "ty": "1.5.0",
