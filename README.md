@@ -69,8 +69,9 @@ or [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim/) for a build-you
 - Neovim 0.12.0
   - As of Telescope commit `85922dd`,
     Neovim [must be compiled with LuaJIT](https://github.com/nvim-telescope/telescope.nvim/blob/85922dd/README.md#getting-started)
-  - This project is built and used on Neovim nightly on Ubuntu 24.04
-    using [bob](https://github.com/MordechaiHadad/bob).
+  - This project is built and used on a mix of
+    Neovim nightly on Ubuntu 24.04 (using [bob](https://github.com/MordechaiHadad/bob))
+    and whatever stable Neovim is packaged by the unstable channel NixOS.
 - [`tree-sitter-cli`](https://github.com/tree-sitter/tree-sitter/tree/master/crates/cli)
   (currently 0.25.0 or later)
 - [`fd`](https://github.com/sharkdp/fd),
