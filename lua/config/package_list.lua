@@ -216,7 +216,13 @@ list.lazy = {
     },
 
     -- Language-specific.
-    { "mrcjkb/rustaceanvim",     lazy = false },
+    {
+        "mrcjkb/rustaceanvim",
+        lazy = false,
+        dependencies = {
+            "mrjones2014/codesettings.nvim"
+        }
+    },
     { "mfussenegger/nvim-jdtls", lazy = true },
     require("plugins.lazydev"),
     require("plugins.markdown_preview"),
