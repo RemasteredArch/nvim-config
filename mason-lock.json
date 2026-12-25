@@ -1,6 +1,6 @@
 {
   "actionlint": "v1.7.12",
-  "astro-language-server": "2.17.4",
+  "astro-language-server": "2.17.5",
   "bash-language-server": "5.8.1",
   "biome": "2.6.11",
   "codelldb": "v1.12.3",
@@ -24,7 +24,7 @@
   "shellcheck": "v0.11.0",
   "shfmt": "v3.15.0",
   "taplo": "0.10.0",
-  "tinymist": "v0.14.6",
+  "tinymist": "v0.15.14",
   "ty": "1.5.0",
   "vtsls": "0.3.0",
   "yaml-language-server": "2.0.0",
