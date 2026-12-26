@@ -119,7 +119,7 @@ local function mappings_and_setup(mappings)
         module.set_all(mappings, buffnr)
     end
 
-    return { mapping = mappings, setup = setup }
+    return { mappings = mappings, setup = setup }
 end
 
 --- Key mappings related to diagnostics.
@@ -135,19 +135,29 @@ function module.diagnostics()
     })
 end
 
---- Key mappings for nvim-cmp.
+--- Key mappings for blink.cmp.
 ---
---- @return table<string, cmp.Mapping>
-function module.cmp()
-    local cmp = require("cmp")
-
-    -- Adds keybinds onto the existing preset.
-    return cmp.mapping.preset.insert({
-        -- Selects and confirms the current item.
-        --
-        -- Use `select = false` to require manual selection.
-        ["<Tab>"] = cmp.mapping.confirm({ select = true })
-    })
+--- @return blink.cmp.KeymapConfig
+function module.blink_cmp()
+    return {
+        preset = "super-tab",
+        ["<Up>"] = {
+            function(cmp)
+                local result = cmp.select_prev()
+                cmp.show_documentation()
+                return result
+            end,
+            "fallback"
+        },
+        ["<Down>"] = {
+            function(cmp)
+                local result = cmp.select_next()
+                cmp.show_documentation()
+                return result
+            end,
+            "fallback"
+        }
+    }
 end
 
 --- Key mappings for LSPs.

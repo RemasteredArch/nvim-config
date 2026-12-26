@@ -1,7 +1,7 @@
 --[[
 SPDX-License-Identifier: AGPL-3.0-or-later
 
-Copyright © 2024 RemasteredArch
+Copyright © 2026 RemasteredArch
 
 This file is part of nvim-config.
 
@@ -18,25 +18,27 @@ You should have received a copy of the GNU Affero General Public License along
 with nvim-config. If not, see <https://www.gnu.org/licenses/>.
 ]]
 
--- `cmp.lua`: configurations for nvim-cmp
+--- @type LazyPluginSpec
+return {
+    "saghen/blink.cmp",
+    version = "1.*",
 
-local module = {}
-
-function module.setup()
-    local mapping = require("config.keymap").cmp()
-
-    require("cmp").setup({
+    --- @module "blink.cmp"
+    --- @type blink.cmp.Config
+    opts = {
+        keymap = require("config.keymap").blink_cmp(),
+        appearance = {
+            nerd_font_variant = "normal"
+        },
         sources = {
-            { name = "nvim_lsp" },
-            { name = "lazydev" }
-        },
-        snippet = {
-            expand = function(args)
-                require("luasnip").lsp_expand(args.body)
-            end
-        },
-        mapping = mapping
-    })
-end
-
-return module
+            providers = {
+                -- It's not clear to me what this is actually doing, but whatever.
+                lazydev = {
+                    name = "LazyDev",
+                    module = "lazydev.integrations.blink",
+                    score_offset = 100
+                }
+            }
+        }
+    }
+}
