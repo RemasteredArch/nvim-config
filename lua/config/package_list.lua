@@ -188,7 +188,12 @@ list.lazy = {
     },
 
     -- Linters.
-    { "mfussenegger/nvim-lint" },
+    {
+        "mfussenegger/nvim-lint",
+        config = function()
+            require("plugins.nvim-lint").setup(list.mason.linter)
+        end
+    },
 
     -- Formatters.
     {

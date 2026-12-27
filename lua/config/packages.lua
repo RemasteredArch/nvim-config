@@ -88,8 +88,6 @@ end
 function module.setup()
     require("mason").setup()
 
-    require("config.lint").setup(module.list.mason.linter)
-
     require("config.format").setup(module.list.mason.formatter)
 
     require("mason-tool-installer").setup({
