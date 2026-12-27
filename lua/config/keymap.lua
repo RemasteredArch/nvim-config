@@ -20,7 +20,7 @@ with nvim-config. If not, see <https://www.gnu.org/licenses/>.
 
 -- `keymap.lua`: various key mappings.
 
---- @module "lazy"
+--- @require "blink.cmp"
 
 --- @alias VimModeShort # See |modes()|.
 --- | "n" Normal

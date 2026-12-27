@@ -18,6 +18,8 @@ You should have received a copy of the GNU Affero General Public License along
 with nvim-config. If not, see <https://www.gnu.org/licenses/>.
 ]]
 
+--- @require "lazy"
+
 --- @type LazyPluginSpec
 return {
     "saghen/blink.cmp",
