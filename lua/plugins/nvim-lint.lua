@@ -1,7 +1,7 @@
 --[[
 SPDX-License-Identifier: AGPL-3.0-or-later
 
-Copyright © 2024 RemasteredArch
+Copyright © 2024-2026 RemasteredArch
 
 This file is part of nvim-config.
 
@@ -18,18 +18,26 @@ You should have received a copy of the GNU Affero General Public License along
 with nvim-config. If not, see <https://www.gnu.org/licenses/>.
 ]]
 
--- `lint.lua`: linter configurations. Intended to be called by `packages.lua`.
+--- @require "lazy"
 
 local module = {}
 
-function module.setup(linters_by_ft)
-    require("lint").linters_by_ft = linters_by_ft
+--- @param linters_by_ft table<string, string[]>
+---
+--- @return LazyPluginSpec
+function module.spec(linters_by_ft)
+    return {
+        "mfussenegger/nvim-lint",
+        config = function()
+            require("lint").linters_by_ft = linters_by_ft
 
-    vim.api.nvim_create_autocmd({ "BufWritePost" }, {
-        callback = function()
-            require("lint").try_lint() -- Runs based on `linters_by_ft`
+            vim.api.nvim_create_autocmd({ "BufWritePost" }, {
+                callback = function()
+                    require("lint").try_lint() -- Runs based on `linters_by_ft`.
+                end
+            })
         end
-    })
+    }
 end
 
 return module
