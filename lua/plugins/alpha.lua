@@ -86,12 +86,7 @@ end
 return {
     "goolord/alpha-nvim",
     dependencies = {
-        {
-            "nvim-tree/nvim-web-devicons",
-            config = function()
-                require("nvim-web-devicons").setup()
-            end
-        }
+        { "nvim-tree/nvim-web-devicons" }
     },
     config = setup
 }
