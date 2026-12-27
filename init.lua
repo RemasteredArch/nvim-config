@@ -20,6 +20,9 @@ with nvim-config. If not, see <https://www.gnu.org/licenses/>.
 
 -- `init.lua`: initialization file for Neovim, exists primarily to pull from other config files, under `lua/config/*.lua`
 
+-- Neovim seems to provide the same seed at every startup for mysterious reasons.
+math.randomseed(os.time())
+
 --[ OPTIONS ]--
 require("config.options").setup()
 require("config.filetype").setup()
